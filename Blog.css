@@ -1,0 +1,215 @@
+body {
+  background: #ffffff;
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Outer spacing */
+.nav-wrapper {
+  padding: 15px;
+}
+
+/* Navbar */
+.custom-navbar {
+  background: linear-gradient(180deg, #061c30, #0b3b63);
+  border-radius: 10px;
+  padding: 15px 30px;
+}
+
+/* Logo box */
+.logo-box {
+  background: #072033;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.logo-box img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Menu */
+.nav-menu .nav-link {
+  color: #ffffff;
+  font-weight: 500;
+  margin: 0 10px;
+  position: relative;
+}
+
+/* Active underline */
+.nav-menu .nav-link.active {
+  color: #f6c667;
+}
+
+.nav-menu .nav-link.active::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -6px;
+  width: 20px;
+  height: 2px;
+  background: #f6c667;
+}
+
+/* Right icons */
+.nav-right i {
+  color: #ffffff;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* Login button */
+.login-btn {
+  background: #f6c667;
+  border: none;
+  border-radius: 25px;
+  padding: 6px 22px;
+  font-weight: 600;
+}
+
+.login-btn:hover {
+  background: #e5b85c;
+}
+
+/* Mobile */
+@media (max-width: 991px) {
+  .nav-right {
+    justify-content: center;
+    margin-top: 15px;
+  }
+
+  .nav-menu {
+    text-align: center;
+  }
+}.footer {
+      background-color: #212529;
+      color: #f8f9fa;
+      /*padding: 40px 20px;*/
+      padding-top:15px;
+
+    }
+    .footer h5 {
+      color: white;
+      margin-bottom: 20px;
+    }
+    .footer a {
+      color: #f8f9fa;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 8px;
+    }
+    .footer a:hover {
+      text-decoration: underline;
+    }
+    .footer .logo-section h3 {
+      font-weight: bold;
+      color: #ffc107;
+    }
+    .footer .logo-section p {
+      font-style: italic;
+      margin-top: 5px;
+    }
+    /*.footer .social-icons a {
+      font-size: 20px;
+      margin-right: 15px;
+      color: #f8f9fa;
+    }*/
+    .footer .social-icons a:hover {
+      color: #ffc107;
+    }
+    @media (max-width: 576px) {
+      .footer .row > div {
+        margin-bottom: 30px;
+      }
+    }
+  .footer
+    {
+      background-color: #031e3a !important;
+      /*display: inline-block;*/
+      
+    }
+   
+.article-section {
+     /* padding: 40px 20px;*/
+    }
+    .article-title {
+      font-size: 20px;
+      font-weight: bold;
+      color: black;
+      margin-bottom: 10px;
+    }
+    .article-date {
+      font-size: 14px;
+      color: #6c757d;
+      margin-bottom: 10px;
+    }
+    .article-content h4 {
+      font-size: 20px;
+      color: #343a40;
+      margin-top: 5px;
+    }
+    .article-content p {
+      font-size: 16px;
+      color: #555;
+      line-height: 1.6;
+    }
+    .highlight-box {
+      background-color: #e3f2fd;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+    }
+    .highlight-box img {
+      max-width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+    .highlight-box h5 {
+      font-size: 18px;
+      font-weight: bold;
+      color: #0d6efd;
+    }
+
+      .section-title {
+      font-size: 1.8rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      color: #343a40;
+    }
+    .gadget-card {
+      background-color: #ffffff;
+      border-radius: 8px;
+      padding: 1rem;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s ease;
+    }
+    .gadget-card:hover {
+      transform: translateY(-5px);
+    }
+    .gadget-title {
+      font-size: 1.1rem;
+      font-weight: 500;
+      margin-bottom: 0.5rem;
+      color: #212529;
+    }
+    .gadget-description {
+      font-size: 0.95rem;
+      color: #6c757d;
+    }
+    .why-it-matters {
+      margin-top: 2rem;
+      padding: 1rem;
+      background-color: #e9f7ef;
+      border-left: 4px solid #28a745;
+      border-radius: 6px;
+    }
+    .why-title {
+      font-weight: 600;
+      color: #155724;
+      margin-bottom: 0.5rem;
+    }
+    .why-text {
+      color: #155724;
+      font-size: 0.95rem;
+    }
